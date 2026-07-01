@@ -1,0 +1,1234 @@
+canonical_identifier: bkk:krp/KR6j0300/v1
+canonical_location: https://kanripo.org/bkk/KR6j0300/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+metadata:
+  title: 不空羂索神變真言經
+  identifiers:
+    alt_id:
+    - T20n1092
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/T/T20/T20n1092.xml
+    old_id: T20n1092
+  edition:
+    short: bkk
+editions:
+- short: 宋
+  label: 宋
+  source_xml_id: wit1
+- short: 元
+  label: 元
+  source_xml_id: wit2
+- short: 明
+  label: 明
+  source_xml_id: wit3
+- short: 乙
+  label: 乙
+  source_xml_id: wit4
+- short: 大
+  label: 大
+  source_xml_id: wit.orig
+- short: 麗-CB
+  label: 麗-CB
+  source_xml_id: wit5
+- short: 房山-CB
+  label: 房山-CB
+  source_xml_id: wit8
+- short: 嘉興乙-CB
+  label: 嘉興乙-CB
+  source_xml_id: wit11
+- short: 磧乙-CB
+  label: 磧乙-CB
+  source_xml_id: wit13
+- short: 宮-CB
+  label: 宮-CB
+  source_xml_id: wit10
+- short: 甲
+  label: 甲
+  source_xml_id: wit14
+- short: 思溪乙-CB
+  label: 思溪乙-CB
+  source_xml_id: wit6
+- short: 普寧-CB
+  label: 普寧-CB
+  source_xml_id: wit7
+- short: T
+assets:
+  parts:
+  - {seq: 0, filename: KR6j0300_000.yaml, hash: 'sha256:9b3e8b122db20eb8af42ad16a482d0ad2beada6abffdd5f8ce2e7a69b5bc7a3e'}
+  - {seq: 1, filename: KR6j0300_001.yaml, hash: 'sha256:7eb96059b0fa9da464d63c9d1cb34e1ef81e46a969ed2e8096fbb106d9fb48b5'}
+  - {seq: 2, filename: KR6j0300_002.yaml, hash: 'sha256:3cd66603db2ee8bb2fcc3985584d1d1a71fd4c2a29e7934a293f7bc463d4175a'}
+  - {seq: 3, filename: KR6j0300_003.yaml, hash: 'sha256:41c137f47bfa685edb8bed0598e75923e13f5271e2b4f93631b84a26764479c9'}
+  - {seq: 4, filename: KR6j0300_004.yaml, hash: 'sha256:904b1e6a4f084e57d8ece6d20ddf967cf0dedac36306addfc12a1b9232ea9262'}
+  - {seq: 5, filename: KR6j0300_005.yaml, hash: 'sha256:aeb5810a73400b08cc6ef57cefad69f53db114076908e9ccd5826094c6a76630'}
+  - {seq: 6, filename: KR6j0300_006.yaml, hash: 'sha256:8c0602f47ded6818c3b01ad5da5db5fcf64bf868f633fbe0667e1cf4d1f3ff67'}
+  - {seq: 7, filename: KR6j0300_007.yaml, hash: 'sha256:8db557f0c3989c8c4794b1fe54fe5da0e9c93c4bdde886f6f92b25e742e80187'}
+  - {seq: 8, filename: KR6j0300_008.yaml, hash: 'sha256:49d7fe2b9bc61f696f3ecc14de2e15d7960dd965f7c27f6ae7c76be79060fee5'}
+  - {seq: 9, filename: KR6j0300_009.yaml, hash: 'sha256:42d7e3804f1fc4f50c9592ff7e1bd7094d02a0a855cc0a53873e1447a880f25b'}
+  - {seq: 10, filename: KR6j0300_010.yaml, hash: 'sha256:849a0768b3997107b64d8b089af6958dff3f67cb1c7f8617b8e454c54bb8e4ac'}
+  - {seq: 11, filename: KR6j0300_011.yaml, hash: 'sha256:734e7705bb5298b08e13c99177d9ca23a0d66060f5eefe1b17903eed30fd1d78'}
+  - {seq: 12, filename: KR6j0300_012.yaml, hash: 'sha256:140076377ff0f3f94500b86954a4b3d214115d539daf4ee910828fc841e23477'}
+  - {seq: 13, filename: KR6j0300_013.yaml, hash: 'sha256:d82570ec7dc99fe6ebf97103555b61522ebdbcc4872b40a5ac2606aa3faffd5b'}
+  - {seq: 14, filename: KR6j0300_014.yaml, hash: 'sha256:35d599c140e98206524c75c4a027904ebfa846e71397fea1007c1c54db1007e8'}
+  - {seq: 15, filename: KR6j0300_015.yaml, hash: 'sha256:fd5433f79ab4305e6623adf2d9220a64fece8a2bbb777cebeac62c95c171a0eb'}
+  - {seq: 16, filename: KR6j0300_016.yaml, hash: 'sha256:14ed1df58d38c22ad40e2086351a9b32ea2a8143d026143e65e69b764fd42aa6'}
+  - {seq: 17, filename: KR6j0300_017.yaml, hash: 'sha256:973e42fa9c8cc9336810e5bd7f186913b807dc660a8a41485f95bc6bcf09e7fe'}
+  - {seq: 18, filename: KR6j0300_018.yaml, hash: 'sha256:8154a010f9eb70a77c97a8fb0c55996a55b24ea3c19143623f17e8cda15d7d0c'}
+  - {seq: 19, filename: KR6j0300_019.yaml, hash: 'sha256:acfbb4014165cab4dfb4207986f8cc7fc92fb4a5427403703d3e21622a7a6384'}
+  - {seq: 20, filename: KR6j0300_020.yaml, hash: 'sha256:026e85291f6a3be007f5a91d6bac2917115ccc82a7be0dfe45a567cfebdd9816'}
+  - {seq: 21, filename: KR6j0300_021.yaml, hash: 'sha256:a6dbe58116484432e3cde1c06a1603de55269decb1605f6a9a9aa3febf2efa99'}
+  - {seq: 22, filename: KR6j0300_022.yaml, hash: 'sha256:07ec0d23c29dce9e93c7fc20ef6a96009b36a8465b81507f7b6568ee3aad5631'}
+  - {seq: 23, filename: KR6j0300_023.yaml, hash: 'sha256:28474d0feb226d79a960298d1b374d8c7930ac5f4c4cd68af4633b2156315594'}
+  - {seq: 24, filename: KR6j0300_024.yaml, hash: 'sha256:3ef361d49d21c40cd639f59b17f63525382d07df2537e9113e7fa69e838d1f0d'}
+  - {seq: 25, filename: KR6j0300_025.yaml, hash: 'sha256:58a14bb669ecd6c55574b0d60c52644c939191fb976cfb254ba539eb9a62b41b'}
+  - {seq: 26, filename: KR6j0300_026.yaml, hash: 'sha256:d9cce79e138300a4fe2504d8cd10252a3d711c275a177b4fb4ca554cdc6e5766'}
+  - {seq: 27, filename: KR6j0300_027.yaml, hash: 'sha256:27525e2bed55196aef31cffe62bf08b385a9c10ba4f545cdbb7187e1fbd25e95'}
+  - {seq: 28, filename: KR6j0300_028.yaml, hash: 'sha256:19ecc379f6c727199f752579b9204ef60f9e1155c3c77966afca6b53593771ec'}
+  - {seq: 29, filename: KR6j0300_029.yaml, hash: 'sha256:0cdf5233d880fcce1e2ca6d4c1291de5fae3470262f25e28ef0500592fdc6906'}
+  - {seq: 30, filename: KR6j0300_030.yaml, hash: 'sha256:045467bc92d042d027ed7bc9e24a21628f317f9567e27f7b882d7effc52b21b5'}
+  markers:
+  - {seq: 1, role: markers, filename: assets/KR6j0300_001.markers.yaml, hash: 'sha256:aa7ddb2a220919667ad9b491dc2d98230779a591889f18df12d7b0895c49816d'}
+  - {seq: 2, role: markers, filename: assets/KR6j0300_002.markers.yaml, hash: 'sha256:ad782a065042a1d31f32a80bfba079c3f34ef067504dd5847ef6839c8c732202'}
+  - {seq: 3, role: markers, filename: assets/KR6j0300_003.markers.yaml, hash: 'sha256:047bd7cf0e99181401ec267e964675550df16fc47021f8d61148f68c2ee9c181'}
+  - {seq: 4, role: markers, filename: assets/KR6j0300_004.markers.yaml, hash: 'sha256:490edbb54ab0fd61ae547d9960d1879e10f6d3392506ff7cf3f3aca08bf5e20a'}
+  - {seq: 5, role: markers, filename: assets/KR6j0300_005.markers.yaml, hash: 'sha256:83ebe6c95b18f8f5b6c1caec2f3a7edffcab632533318ba2cde306db9df57de4'}
+  - {seq: 6, role: markers, filename: assets/KR6j0300_006.markers.yaml, hash: 'sha256:f118da018b8356d1842b30694d16127efe63fb40f8004cb985986c3c4866a18e'}
+  - {seq: 7, role: markers, filename: assets/KR6j0300_007.markers.yaml, hash: 'sha256:29a0d4d7dd0758c57feb13eef8a45b392242152016c0bed957b911766cf04e22'}
+  - {seq: 8, role: markers, filename: assets/KR6j0300_008.markers.yaml, hash: 'sha256:5e3822be3b5ee31634b1e37baf0e38435d513a571b5d149300b1970bb0ecb639'}
+  - {seq: 9, role: markers, filename: assets/KR6j0300_009.markers.yaml, hash: 'sha256:6d7d83a708677fe25b1a6218bec2123cc382e74b3290328c9dc0b7f34167feaf'}
+  - {seq: 10, role: markers, filename: assets/KR6j0300_010.markers.yaml, hash: 'sha256:6a1add510676e9de55912a1170cac80666bb5aa6c804f7f97d2e70aae46c7b01'}
+  - {seq: 11, role: markers, filename: assets/KR6j0300_011.markers.yaml, hash: 'sha256:e61952544753e5670c61d668b030b3d1942c8df02016b19263e9702da1e79ba8'}
+  - {seq: 12, role: markers, filename: assets/KR6j0300_012.markers.yaml, hash: 'sha256:1f535765b911050ba056a8229977d85a3e7db6992c3cfc5545c058a7bda208f5'}
+  - {seq: 13, role: markers, filename: assets/KR6j0300_013.markers.yaml, hash: 'sha256:d53e9bc40c534b2ed194d393f7b074e8bc17f4bf674069f3c693baaa5f1781be'}
+  - {seq: 14, role: markers, filename: assets/KR6j0300_014.markers.yaml, hash: 'sha256:5ee7c18bf1646dbc574d8b326167bfaeb7738548177b7bb3822766099f9fd438'}
+  - {seq: 15, role: markers, filename: assets/KR6j0300_015.markers.yaml, hash: 'sha256:dfe766190108d13ace87cfd7188e081036401db517d15b608de627abd97e358f'}
+  - {seq: 16, role: markers, filename: assets/KR6j0300_016.markers.yaml, hash: 'sha256:79df89d7e6965d2d0c0880b0f866c8bd660acfc0273fbf6c53b5d58e753250d8'}
+  - {seq: 17, role: markers, filename: assets/KR6j0300_017.markers.yaml, hash: 'sha256:e87ff5ff7b04e92c5088d6bb5ff888b563dda12e9098f78c77e38c6ff63fd39c'}
+  - {seq: 18, role: markers, filename: assets/KR6j0300_018.markers.yaml, hash: 'sha256:1e40064a5511b16aae2648cbff89f2cf6500f6df1456692b2e1b3182b8b8fe56'}
+  - {seq: 19, role: markers, filename: assets/KR6j0300_019.markers.yaml, hash: 'sha256:c9dea6304c820b287b5bcd23afa0ba248e085c1100b56f8ee066cc48246cfd55'}
+  - {seq: 20, role: markers, filename: assets/KR6j0300_020.markers.yaml, hash: 'sha256:a52dbe592b06cc36c64bfafaea73bcd24ab015e5ac11da1cd83990a73d59444e'}
+  - {seq: 21, role: markers, filename: assets/KR6j0300_021.markers.yaml, hash: 'sha256:391f91e3d3bb303cb2e9ea9b2f02fb71c87de9097070cbcef1a1123c4e88bfa6'}
+  - {seq: 22, role: markers, filename: assets/KR6j0300_022.markers.yaml, hash: 'sha256:321683e1872a220c68dbe08a8ef5f14d27d9ddc0582e8d9b926fc889143b18b1'}
+  - {seq: 23, role: markers, filename: assets/KR6j0300_023.markers.yaml, hash: 'sha256:692089081e0094e23835ec4d9c69fd250c5a8476245a4f16cc2eb32967c2e12e'}
+  - {seq: 24, role: markers, filename: assets/KR6j0300_024.markers.yaml, hash: 'sha256:e7400b9e788b51f6cd78955d437bc85fe40d3fb40a765d0454197fce05fdf780'}
+  - {seq: 25, role: markers, filename: assets/KR6j0300_025.markers.yaml, hash: 'sha256:5b976992a846b6dbaa983a1d8bb6fc28a0d2af64d89dc1a03d971fff08ac313e'}
+  - {seq: 26, role: markers, filename: assets/KR6j0300_026.markers.yaml, hash: 'sha256:f5d4f669bdf99bbcdd8014969708cc01cfb51f2af08ec3e45bf4c8e6f635a82e'}
+  - {seq: 27, role: markers, filename: assets/KR6j0300_027.markers.yaml, hash: 'sha256:68fa6fa253ab1bf5e54364f39e8430a14936d361314d32ac1432c163a410f048'}
+  - {seq: 28, role: markers, filename: assets/KR6j0300_028.markers.yaml, hash: 'sha256:1f4df54f33ab781c3defea62d01a6391e4860bdbec98b88a0c55916d337959c7'}
+  - {seq: 29, role: markers, filename: assets/KR6j0300_029.markers.yaml, hash: 'sha256:325398b4cf8fec35956e60c82c0b17c08c86d3bc224c6751fad6fe433634fed0'}
+  - {seq: 30, role: markers, filename: assets/KR6j0300_030.markers.yaml, hash: 'sha256:ee9537950d8a6d5511eb1315984f23bbe5906753107f320201bdb508650be809'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: KR6j0300_T_001-juan-start
+    span:
+    - body
+    - 0
+    - 8942
+  label: 不空羂索神變真言經卷第一
+  type: juan
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6j0300_T_001-mulu-1
+    span:
+    - body
+    - 11
+    - 11
+  label: 1 母陀羅尼真言序品
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6j0300_T_002-juan-start
+    span:
+    - body
+    - 0
+    - 6861
+  label: 不空羂索神變真言經卷第二
+  type: juan
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6j0300_T_002-mulu-1
+    span:
+    - body
+    - 11
+    - 11
+  label: 2 祕密心真言品
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6j0300_T_002-mulu-2
+    span:
+    - body
+    - 2949
+    - 2949
+  label: 3 祕密成就真言品
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6j0300_T_003-juan-start
+    span:
+    - body
+    - 0
+    - 6026
+  label: 不空羂索神變真言經卷第三
+  type: juan
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6j0300_T_003-mulu-1
+    span:
+    - body
+    - 2960
+    - 2960
+  label: 4 祕密印三昧耶品
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6j0300_T_004-juan-start
+    span:
+    - body
+    - 0
+    - 5635
+  label: 不空羂索神變真言經卷第四
+  type: juan
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6j0300_T_004-mulu-1
+    span:
+    - body
+    - 3382
+    - 3382
+  label: 5 法界密印莊嚴品
+  type: mulu
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR6j0300_T_005-juan-start
+    span:
+    - body
+    - 0
+    - 6813
+  label: 不空羂索神變真言經卷第五
+  type: juan
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR6j0300_T_005-mulu-1
+    span:
+    - body
+    - 11
+    - 11
+  label: 6 罥索成就品
+  type: mulu
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR6j0300_T_005-mulu-2
+    span:
+    - body
+    - 11
+    - 11
+  label: '1'
+  type: mulu
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6j0300_T_006-juan-start
+    span:
+    - body
+    - 0
+    - 7281
+  label: 不空羂索神變真言經卷第六
+  type: juan
+  level: 1
+- ref:
+    seq: 7
+    marker_id: KR6j0300_T_007-juan-start
+    span:
+    - body
+    - 0
+    - 7820
+  label: 不空羂索神變真言經卷第七
+  type: juan
+  level: 1
+- ref:
+    seq: 7
+    marker_id: KR6j0300_T_007-mulu-1
+    span:
+    - body
+    - 11
+    - 11
+  label: 7 護摩增益品
+  type: mulu
+  level: 1
+- ref:
+    seq: 7
+    marker_id: KR6j0300_T_007-mulu-2
+    span:
+    - body
+    - 6229
+    - 6229
+  label: 8 祕密灌頂品
+  type: mulu
+  level: 1
+- ref:
+    seq: 8
+    marker_id: KR6j0300_T_008-juan-start
+    span:
+    - body
+    - 0
+    - 6426
+  label: 不空羂索神變真言經卷第八
+  type: juan
+  level: 1
+- ref:
+    seq: 8
+    marker_id: KR6j0300_T_008-mulu-1
+    span:
+    - body
+    - 11
+    - 11
+  label: 9 三三昧耶像品
+  type: mulu
+  level: 1
+- ref:
+    seq: 8
+    marker_id: KR6j0300_T_008-mulu-2
+    span:
+    - body
+    - 3433
+    - 3433
+  label: 10 護摩安隱品
+  type: mulu
+  level: 1
+- ref:
+    seq: 8
+    marker_id: KR6j0300_T_008-mulu-3
+    span:
+    - body
+    - 4778
+    - 4778
+  label: 11 清淨無垢蓮華王品
+  type: mulu
+  level: 1
+- ref:
+    seq: 9
+    marker_id: KR6j0300_T_009-juan-start
+    span:
+    - body
+    - 0
+    - 8214
+  label: 不空羂索神變真言經卷第九
+  type: juan
+  level: 1
+- ref:
+    seq: 9
+    marker_id: KR6j0300_T_009-mulu-1
+    span:
+    - body
+    - 11
+    - 11
+  label: 12 廣大解脫曼拏羅品
+  type: mulu
+  level: 1
+- ref:
+    seq: 9
+    marker_id: KR6j0300_T_009-mulu-2
+    span:
+    - body
+    - 3779
+    - 3779
+  label: 13 最勝明王真言品
+  type: mulu
+  level: 1
+- ref:
+    seq: 10
+    marker_id: KR6j0300_T_010-juan-start
+    span:
+    - body
+    - 0
+    - 5746
+  label: 不空羂索神變真言經卷第十
+  type: juan
+  level: 1
+- ref:
+    seq: 10
+    marker_id: KR6j0300_T_010-mulu-1
+    span:
+    - body
+    - 11
+    - 11
+  label: 14 奮怒王品
+  type: mulu
+  level: 1
+- ref:
+    seq: 11
+    marker_id: KR6j0300_T_011-juan-start
+    span:
+    - body
+    - 0
+    - 8201
+  label: 不空羂索神變真言經卷第十一
+  type: juan
+  level: 1
+- ref:
+    seq: 11
+    marker_id: KR6j0300_T_011-mulu-1
+    span:
+    - body
+    - 11
+    - 11
+  label: 15 悉地王真言品
+  type: mulu
+  level: 1
+- ref:
+    seq: 12
+    marker_id: KR6j0300_T_012-juan-start
+    span:
+    - body
+    - 0
+    - 8710
+  label: 不空羂索神變真言經卷第十二
+  type: juan
+  level: 1
+- ref:
+    seq: 12
+    marker_id: KR6j0300_T_012-mulu-1
+    span:
+    - body
+    - 11
+    - 11
+  label: 16 廣博摩尼香王品
+  type: mulu
+  level: 1
+- ref:
+    seq: 12
+    marker_id: KR6j0300_T_012-mulu-2
+    span:
+    - body
+    - 2458
+    - 2458
+  label: 17 金剛摩尼藥品
+  type: mulu
+  level: 1
+- ref:
+    seq: 12
+    marker_id: KR6j0300_T_012-mulu-3
+    span:
+    - body
+    - 4023
+    - 4023
+  label: 18 如意摩尼瓶品
+  type: mulu
+  level: 1
+- ref:
+    seq: 12
+    marker_id: KR6j0300_T_012-mulu-4
+    span:
+    - body
+    - 5981
+    - 5981
+  label: 19 如來加持品
+  type: mulu
+  level: 1
+- ref:
+    seq: 13
+    marker_id: KR6j0300_T_013-juan-start
+    span:
+    - body
+    - 0
+    - 6549
+  label: 不空羂索神變真言經卷第十三
+  type: juan
+  level: 1
+- ref:
+    seq: 13
+    marker_id: KR6j0300_T_013-mulu-1
+    span:
+    - body
+    - 11
+    - 11
+  label: 20 溥遍心印真言出世間品
+  type: mulu
+  level: 1
+- ref:
+    seq: 13
+    marker_id: KR6j0300_T_013-mulu-2
+    span:
+    - body
+    - 2914
+    - 2914
+  label: 21 溥遍心印真言世間品
+  type: mulu
+  level: 1
+- ref:
+    seq: 14
+    marker_id: KR6j0300_T_014-juan-start
+    span:
+    - body
+    - 0
+    - 8042
+  label: 不空羂索神變真言經卷第十四
+  type: juan
+  level: 1
+- ref:
+    seq: 14
+    marker_id: KR6j0300_T_014-mulu-1
+    span:
+    - body
+    - 11
+    - 11
+  label: 22 不思議觀陀羅尼真言品
+  type: mulu
+  level: 1
+- ref:
+    seq: 14
+    marker_id: KR6j0300_T_014-mulu-2
+    span:
+    - body
+    - 4647
+    - 4647
+  label: 23 陀羅尼真言辯解脫品
+  type: mulu
+  level: 1
+- ref:
+    seq: 15
+    marker_id: KR6j0300_T_015-juan-start
+    span:
+    - body
+    - 0
+    - 9596
+  label: 不空羂索神變真言經卷第十五
+  type: juan
+  level: 1
+- ref:
+    seq: 15
+    marker_id: KR6j0300_T_015-mulu-1
+    span:
+    - body
+    - 11
+    - 11
+  label: 24 最上神變解脫壇品
+  type: mulu
+  level: 1
+- ref:
+    seq: 15
+    marker_id: KR6j0300_T_015-mulu-2
+    span:
+    - body
+    - 3511
+    - 3511
+  label: 25 光焰真言品
+  type: mulu
+  level: 1
+- ref:
+    seq: 15
+    marker_id: KR6j0300_T_015-mulu-3
+    span:
+    - body
+    - 4818
+    - 4818
+  label: 26 出世解脫壇像品
+  type: mulu
+  level: 1
+- ref:
+    seq: 15
+    marker_id: KR6j0300_T_015-mulu-4
+    span:
+    - body
+    - 6548
+    - 6548
+  label: 27 一切菩薩敬禮解脫三昧耶真言品
+  type: mulu
+  level: 1
+- ref:
+    seq: 16
+    marker_id: KR6j0300_T_016-juan-start
+    span:
+    - body
+    - 0
+    - 5367
+  label: 不空羂索神變真言經卷第十六
+  type: juan
+  level: 1
+- ref:
+    seq: 16
+    marker_id: KR6j0300_T_016-mulu-1
+    span:
+    - body
+    - 2934
+    - 2934
+  label: 28 出世解脫壇印品
+  type: mulu
+  level: 1
+- ref:
+    seq: 16
+    marker_id: KR6j0300_T_016-mulu-2
+    span:
+    - body
+    - 4252
+    - 4252
+  label: 29 出世相應解脫品
+  type: mulu
+  level: 1
+- ref:
+    seq: 17
+    marker_id: KR6j0300_T_017-juan-start
+    span:
+    - body
+    - 0
+    - 9297
+  label: 不空羂索神變真言經卷第十七
+  type: juan
+  level: 1
+- ref:
+    seq: 17
+    marker_id: KR6j0300_T_017-mulu-1
+    span:
+    - body
+    - 11
+    - 11
+  label: 30 根本蓮華頂陀羅尼真言品
+  type: mulu
+  level: 1
+- ref:
+    seq: 18
+    marker_id: KR6j0300_T_018-juan-start
+    span:
+    - body
+    - 0
+    - 8543
+  label: 不空羂索神變真言經卷第十八
+  type: juan
+  level: 1
+- ref:
+    seq: 18
+    marker_id: KR6j0300_T_018-mulu-1
+    span:
+    - body
+    - 11
+    - 11
+  label: 31 十地真言品
+  type: mulu
+  level: 1
+- ref:
+    seq: 18
+    marker_id: KR6j0300_T_018-mulu-2
+    span:
+    - body
+    - 5959
+    - 5959
+  label: 32 世間成就品
+  type: mulu
+  level: 1
+- ref:
+    seq: 18
+    marker_id: KR6j0300_T_018-mulu-3
+    span:
+    - body
+    - 7130
+    - 7130
+  label: 33 蓮華頂阿伽陀藥品
+  type: mulu
+  level: 1
+- ref:
+    seq: 19
+    marker_id: KR6j0300_T_019-juan-start
+    span:
+    - body
+    - 0
+    - 9311
+  label: 不空羂索神變真言經卷第十九
+  type: juan
+  level: 1
+- ref:
+    seq: 19
+    marker_id: KR6j0300_T_019-mulu-1
+    span:
+    - body
+    - 11
+    - 11
+  label: 34 護摩成就品
+  type: mulu
+  level: 1
+- ref:
+    seq: 19
+    marker_id: KR6j0300_T_019-mulu-2
+    span:
+    - body
+    - 1000
+    - 1000
+  label: 35 根本蓮華壇品
+  type: mulu
+  level: 1
+- ref:
+    seq: 19
+    marker_id: KR6j0300_T_019-mulu-3
+    span:
+    - body
+    - 3387
+    - 3387
+  label: 36 根本蓮華頂像品
+  type: mulu
+  level: 1
+- ref:
+    seq: 19
+    marker_id: KR6j0300_T_019-mulu-4
+    span:
+    - body
+    - 4108
+    - 4108
+  label: 37 神變密印品
+  type: mulu
+  level: 1
+- ref:
+    seq: 19
+    marker_id: KR6j0300_T_019-mulu-5
+    span:
+    - body
+    - 4862
+    - 4862
+  label: 38 神變真言品
+  type: mulu
+  level: 1
+- ref:
+    seq: 19
+    marker_id: KR6j0300_T_019-mulu-6
+    span:
+    - body
+    - 8268
+    - 8268
+  label: 39 多羅菩薩護持品
+  type: mulu
+  level: 1
+- ref:
+    seq: 19
+    marker_id: KR6j0300_T_019-mulu-7
+    span:
+    - body
+    - 9079
+    - 9079
+  label: 40 大眾護持品
+  type: mulu
+  level: 1
+- ref:
+    seq: 20
+    marker_id: KR6j0300_T_020-juan-start
+    span:
+    - body
+    - 0
+    - 10074
+  label: 不空羂索神變真言經卷第二十
+  type: juan
+  level: 1
+- ref:
+    seq: 20
+    marker_id: KR6j0300_T_020-mulu-1
+    span:
+    - body
+    - 11
+    - 11
+  label: 41 溥遍解脫陀羅尼真言品
+  type: mulu
+  level: 1
+- ref:
+    seq: 20
+    marker_id: KR6j0300_T_020-mulu-2
+    span:
+    - body
+    - 3915
+    - 3915
+  label: 42 溥遍解脫心曼拏羅品
+  type: mulu
+  level: 1
+- ref:
+    seq: 20
+    marker_id: KR6j0300_T_020-mulu-3
+    span:
+    - body
+    - 6460
+    - 6460
+  label: 43 溥遍輪轉輪王阿伽陀藥品
+  type: mulu
+  level: 1
+- ref:
+    seq: 20
+    marker_id: KR6j0300_T_020-mulu-4
+    span:
+    - body
+    - 7587
+    - 7587
+  label: 44 溥遍輪轉輪王神通香品
+  type: mulu
+  level: 1
+- ref:
+    seq: 21
+    marker_id: KR6j0300_T_021-juan-start
+    span:
+    - body
+    - 0
+    - 7945
+  label: '不空羂索神變真言經卷第二十
+
+    一'
+  type: juan
+  level: 1
+- ref:
+    seq: 21
+    marker_id: KR6j0300_T_021-mulu-1
+    span:
+    - body
+    - 11
+    - 11
+  label: 45 如意阿伽陀藥品
+  type: mulu
+  level: 1
+- ref:
+    seq: 21
+    marker_id: KR6j0300_T_021-mulu-2
+    span:
+    - body
+    - 2474
+    - 2474
+  label: 46 無垢光神通解脫壇三昧耶像品
+  type: mulu
+  level: 1
+- ref:
+    seq: 22
+    marker_id: KR6j0300_T_022-juan-start
+    span:
+    - body
+    - 0
+    - 9098
+  label: '不空羂索神變真言經卷第二十
+
+    二'
+  type: juan
+  level: 1
+- ref:
+    seq: 22
+    marker_id: KR6j0300_T_022-mulu-1
+    span:
+    - body
+    - 4398
+    - 4398
+  label: 47 大奮怒王品
+  type: mulu
+  level: 1
+- ref:
+    seq: 22
+    marker_id: KR6j0300_T_022-mulu-2
+    span:
+    - body
+    - 7782
+    - 7782
+  label: 48 一切種族壇印品
+  type: mulu
+  level: 1
+- ref:
+    seq: 23
+    marker_id: KR6j0300_T_023-juan-start
+    span:
+    - body
+    - 0
+    - 7536
+  label: '不空羂索神變真言經卷第二十
+
+    三'
+  type: juan
+  level: 1
+- ref:
+    seq: 23
+    marker_id: KR6j0300_T_023-mulu-1
+    span:
+    - body
+    - 2913
+    - 2913
+  label: 49 大奮怒王字輪壇真言三昧耶品
+  type: mulu
+  level: 1
+- ref:
+    seq: 23
+    marker_id: KR6j0300_T_023-mulu-2
+    span:
+    - body
+    - 5469
+    - 5469
+  label: 50 大奮怒王真言護持品
+  type: mulu
+  level: 1
+- ref:
+    seq: 24
+    marker_id: KR6j0300_T_024-juan-start
+    span:
+    - body
+    - 0
+    - 9214
+  label: '不空羂索神變真言經卷第二十
+
+    四'
+  type: juan
+  level: 1
+- ref:
+    seq: 24
+    marker_id: KR6j0300_T_024-mulu-1
+    span:
+    - body
+    - 11
+    - 11
+  label: 51 執金剛祕密主問疑品
+  type: mulu
+  level: 1
+- ref:
+    seq: 24
+    marker_id: KR6j0300_T_024-mulu-2
+    span:
+    - body
+    - 5129
+    - 5129
+  label: 52 廣大明王央俱捨真言品
+  type: mulu
+  level: 1
+- ref:
+    seq: 25
+    marker_id: KR6j0300_T_025-juan-start
+    span:
+    - body
+    - 0
+    - 7905
+  label: '不空羂索神變真言經卷第二十
+
+    五'
+  type: juan
+  level: 1
+- ref:
+    seq: 25
+    marker_id: KR6j0300_T_025-mulu-1
+    span:
+    - body
+    - 11
+    - 11
+  label: 53 廣大明王摩尼曼拏羅品
+  type: mulu
+  level: 1
+- ref:
+    seq: 25
+    marker_id: KR6j0300_T_025-mulu-2
+    span:
+    - body
+    - 1455
+    - 1455
+  label: 54 廣大明王三三昧耶品
+  type: mulu
+  level: 1
+- ref:
+    seq: 25
+    marker_id: KR6j0300_T_025-mulu-3
+    span:
+    - body
+    - 4391
+    - 4391
+  label: 55 廣大明王阿伽陀藥品
+  type: mulu
+  level: 1
+- ref:
+    seq: 25
+    marker_id: KR6j0300_T_025-mulu-4
+    span:
+    - body
+    - 4993
+    - 4993
+  label: 56 廣大明王央俱捨索曼拏羅品
+  type: mulu
+  level: 1
+- ref:
+    seq: 25
+    marker_id: KR6j0300_T_025-mulu-5
+    span:
+    - body
+    - 6860
+    - 6860
+  label: 57 廣大明王圖像品
+  type: mulu
+  level: 1
+- ref:
+    seq: 26
+    marker_id: KR6j0300_T_026-juan-start
+    span:
+    - body
+    - 0
+    - 6477
+  label: '不空羂索神變真言經卷第二十
+
+    六'
+  type: juan
+  level: 1
+- ref:
+    seq: 26
+    marker_id: KR6j0300_T_026-mulu-1
+    span:
+    - body
+    - 11
+    - 11
+  label: 58 大可畏明王品
+  type: mulu
+  level: 1
+- ref:
+    seq: 26
+    marker_id: KR6j0300_T_026-mulu-2
+    span:
+    - body
+    - 5796
+    - 5796
+  label: 59 然頂香王成就品
+  type: mulu
+  level: 1
+- ref:
+    seq: 27
+    marker_id: KR6j0300_T_027-juan-start
+    span:
+    - body
+    - 0
+    - 6644
+  label: '不空羂索神變真言經卷第二十
+
+    七'
+  type: juan
+  level: 1
+- ref:
+    seq: 27
+    marker_id: KR6j0300_T_027-mulu-1
+    span:
+    - body
+    - 11
+    - 11
+  label: 60 點藥成就品
+  type: mulu
+  level: 1
+- ref:
+    seq: 27
+    marker_id: KR6j0300_T_027-mulu-2
+    span:
+    - body
+    - 1265
+    - 1265
+  label: 61 護摩祕密成就品
+  type: mulu
+  level: 1
+- ref:
+    seq: 27
+    marker_id: KR6j0300_T_027-mulu-3
+    span:
+    - body
+    - 2519
+    - 2519
+  label: 62 斫芻眼藥成就品
+  type: mulu
+  level: 1
+- ref:
+    seq: 27
+    marker_id: KR6j0300_T_027-mulu-4
+    span:
+    - body
+    - 3094
+    - 3094
+  label: 63 神變阿伽陀藥品
+  type: mulu
+  level: 1
+- ref:
+    seq: 27
+    marker_id: KR6j0300_T_027-mulu-5
+    span:
+    - body
+    - 3945
+    - 3945
+  label: 64 召請諸天密護品
+  type: mulu
+  level: 1
+- ref:
+    seq: 27
+    marker_id: KR6j0300_T_027-mulu-6
+    span:
+    - body
+    - 4448
+    - 4448
+  label: 65 大可畏明王像品
+  type: mulu
+  level: 1
+- ref:
+    seq: 27
+    marker_id: KR6j0300_T_027-mulu-7
+    span:
+    - body
+    - 5698
+    - 5698
+  label: 66 大可畏明王壇品
+  type: mulu
+  level: 1
+- ref:
+    seq: 28
+    marker_id: KR6j0300_T_028-juan-start
+    span:
+    - body
+    - 0
+    - 9807
+  label: '不空羂索神變真言經卷第二十
+
+    八'
+  type: juan
+  level: 1
+- ref:
+    seq: 28
+    marker_id: KR6j0300_T_028-mulu-1
+    span:
+    - body
+    - 11
+    - 11
+  label: 67 清淨蓮華明王品
+  type: mulu
+  level: 1
+- ref:
+    seq: 28
+    marker_id: KR6j0300_T_028-mulu-2
+    span:
+    - body
+    - 7440
+    - 7440
+  label: 68 灌頂真言成就品
+  type: mulu
+  level: 1
+- ref:
+    seq: 29
+    marker_id: KR6j0300_T_029-juan-start
+    span:
+    - body
+    - 0
+    - 9821
+  label: '不空羂索神變真言經卷第二十
+
+    九'
+  type: juan
+  level: 1
+- ref:
+    seq: 29
+    marker_id: KR6j0300_T_029-mulu-1
+    span:
+    - body
+    - 11
+    - 11
+  label: 69 灌頂曼拏羅品
+  type: mulu
+  level: 1
+- ref:
+    seq: 29
+    marker_id: KR6j0300_T_029-mulu-2
+    span:
+    - body
+    - 1070
+    - 1070
+  label: 70 不空摩尼供養真言品
+  type: mulu
+  level: 1
+- ref:
+    seq: 29
+    marker_id: KR6j0300_T_029-mulu-3
+    span:
+    - body
+    - 2793
+    - 2793
+  label: 71 祈雨法品
+  type: mulu
+  level: 1
+- ref:
+    seq: 29
+    marker_id: KR6j0300_T_029-mulu-4
+    span:
+    - body
+    - 4484
+    - 4484
+  label: 72 清淨蓮華明王成就品
+  type: mulu
+  level: 1
+- ref:
+    seq: 29
+    marker_id: KR6j0300_T_029-mulu-5
+    span:
+    - body
+    - 6189
+    - 6189
+  label: 73 功德成就品
+  type: mulu
+  level: 1
+- ref:
+    seq: 30
+    marker_id: KR6j0300_T_030-juan-start
+    span:
+    - body
+    - 0
+    - 7508
+  label: 不空羂索神變真言經卷第三十
+  type: juan
+  level: 1
+- ref:
+    seq: 30
+    marker_id: KR6j0300_T_030-mulu-1
+    span:
+    - body
+    - 11
+    - 11
+  label: 74 供養承事品
+  type: mulu
+  level: 1
+- ref:
+    seq: 30
+    marker_id: KR6j0300_T_030-mulu-2
+    span:
+    - body
+    - 1091
+    - 1091
+  label: 75 明王曼拏羅像品
+  type: mulu
+  level: 1
+- ref:
+    seq: 30
+    marker_id: KR6j0300_T_030-mulu-3
+    span:
+    - body
+    - 3153
+    - 3153
+  label: 76 畝捺羅印品
+  type: mulu
+  level: 1
+- ref:
+    seq: 30
+    marker_id: KR6j0300_T_030-mulu-4
+    span:
+    - body
+    - 5212
+    - 5212
+  label: 77 密儀真言品
+  type: mulu
+  level: 1
+- ref:
+    seq: 30
+    marker_id: KR6j0300_T_030-mulu-5
+    span:
+    - body
+    - 5946
+    - 5946
+  label: 78 囑累品
+  type: mulu
+  level: 1
+hash: sha256:e1f4b5d9f680801427683c3653610a9ce9f6e6570cad6228e96f036eac212387
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
